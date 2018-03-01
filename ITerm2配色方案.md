@@ -1,5 +1,5 @@
-> 终端
-
+ 终端
+----------
 ```
 sudo vim /etc/profile
 ```
@@ -49,7 +49,7 @@ source /etc/profile
 ````
 
 
-###设置终端和ls可配色
+### 设置终端和ls可配色
 
 >终端输入vim `~/.bash_profile`
 
@@ -66,7 +66,7 @@ export PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;36m\]\w\[\033[00m\]\$    
 export TERM=xterm-256color
 ```
 
-###设置vim可配色
+### 设置vim可配色
 
 >终端输入 `vim .vimrc`
 
