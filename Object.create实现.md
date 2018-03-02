@@ -1,4 +1,4 @@
-、、、
+```
 if (!Object.created) {
             Object.created = (function(){
                 function F(){}
@@ -12,4 +12,4 @@ if (!Object.created) {
                 }
             })()
         }
-、、、
+```
