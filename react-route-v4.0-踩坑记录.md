@@ -2,7 +2,7 @@
 
 #### 1. 报错如下
 
-![clipboard.png](/img/bV5BCB)
+![clipboard.png](https://segmentfault.com/img/bV5BCB)
 
 #### 2. 代码如下
 
